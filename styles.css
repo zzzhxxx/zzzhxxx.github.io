@@ -1,0 +1,37 @@
+body {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.navbar {
+    background-color: #0d6efd;
+    padding: 15px;
+    border-bottom: 4px solid #0a58ca;
+    display: block !important;
+    text-align: center;
+}
+
+h1,
+h2,
+h3 {
+    color: #0d6efd;
+    margin-top: 20px;
+}
+
+.profile-pic {
+    width: 200px;
+    height: 200px;
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+th {
+    background-color: #e9ecef !important;
+    color: #495057;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
